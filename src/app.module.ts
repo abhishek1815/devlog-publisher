@@ -1,5 +1,5 @@
 import { McpApp, Module, ConfigModule } from '@nitrostack/core';
-import { CalculatorModule } from './modules/calculator/calculator.module.js';
+// import { CalculatorModule } from './modules/calculator/calculator.module.js';
 import { SystemHealthCheck } from './health/system.health.js';
 
 import { DevlogModule } from './devlog/devlog.module.js';
@@ -25,7 +25,7 @@ import { DevlogModule } from './devlog/devlog.module.js';
   description: 'Root application module',
   imports: [
     ConfigModule.forRoot(),
-    CalculatorModule,
+
     DevlogModule
   ],
   providers: [
@@ -33,5 +33,5 @@ import { DevlogModule } from './devlog/devlog.module.js';
     SystemHealthCheck,
   ]
 })
-export class AppModule {}
+export class AppModule { }
 
